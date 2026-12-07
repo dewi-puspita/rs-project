@@ -75,7 +75,8 @@ export default function App() {
     setError(null);
 
     try {
-      const response = await fetch('/api/recommend', {
+      const apiBase = (import.meta.env.VITE_API_URL || '').replace(/\/$/, '');
+      const response = await fetch(`${apiBase}/api/recommend`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
