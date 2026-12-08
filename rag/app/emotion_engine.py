@@ -53,6 +53,16 @@ class EmotionRecommenderEngine:
         return arr
 
     @staticmethod
+    def calculate_emotion_dot_product(vec_a: np.ndarray, vec_b: np.ndarray) -> Optional[float]:
+        """Menghitung Dot Product (Q . D = sum(Q_i * D_i)) antara dua vektor 9 dimensi non-negatif (rentang [0, 1])."""
+        if vec_a is None or vec_b is None:
+            return None
+        if np.isnan(vec_a).any() or np.isnan(vec_b).any():
+            return None
+        score = float(np.dot(vec_a, vec_b))
+        return max(0.0, min(1.0, score))
+
+    @staticmethod
     def calculate_cosine_similarity(vec_a: np.ndarray, vec_b: np.ndarray) -> Optional[float]:
         """Menghitung Cosine Similarity antara dua vektor 9 dimensi."""
         if vec_a is None or vec_b is None:
@@ -108,20 +118,20 @@ class EmotionRecommenderEngine:
             bid = str(c["book_id"]).strip()
             s_ret_norm = norm_retrieval[idx]
 
-            raw_cosine = None
-            s_emo_norm = None
+            raw_dot = None
+            s_emo = None
 
             if is_emotion_active:
                 b_vec = self.get_book_emotion_vector(bid)
                 if b_vec is not None:
-                    raw_cosine = self.calculate_cosine_similarity(user_emotion_vector, b_vec)
-                    if raw_cosine is not None:
-                        # Skalakan [-1.0, 1.0] ke [0.0, 1.0]
-                        s_emo_norm = round((raw_cosine + 1.0) / 2.0, 5)
+                    raw_dot = self.calculate_emotion_dot_product(user_emotion_vector, b_vec)
+                    if raw_dot is not None:
+                        # Dot product vektor non-negatif (Q_i in [0,1], sum(D_i)=1) sudah berada di [0.0, 1.0]
+                        s_emo = round(raw_dot, 5)
 
             # Hitung skor fusi akhir
-            if is_emotion_active and s_emo_norm is not None:
-                final_score = round((alpha * s_ret_norm) + (beta * s_emo_norm), 5)
+            if is_emotion_active and s_emo is not None:
+                final_score = round((alpha * s_ret_norm) + (beta * s_emo), 5)
                 emotion_status = "active"
             else:
                 # Fallback jika emosi tidak disetel
@@ -131,8 +141,9 @@ class EmotionRecommenderEngine:
             scored = dict(c)
             scored.update({
                 "retrieval_score_norm": s_ret_norm,
-                "raw_cosine_similarity": round(raw_cosine, 4) if raw_cosine is not None else None,
-                "emotion_score_norm": s_emo_norm,
+                "emotion_dot_product": round(raw_dot, 4) if raw_dot is not None else None,
+                "raw_cosine_similarity": round(raw_dot, 4) if raw_dot is not None else None,
+                "emotion_score_norm": s_emo,
                 "final_score": final_score,
                 "alpha": alpha,
                 "beta": beta,

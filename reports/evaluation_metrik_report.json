@@ -1,13 +1,13 @@
 {
   "summary": {
-    "P@3": 0.6,
-    "P@5": 0.64,
-    "nDCG@3": 0.7408,
-    "nDCG@5": 0.8908,
+    "P@3": 0.7333,
+    "P@5": 0.76,
+    "nDCG@3": 0.7818,
+    "nDCG@5": 0.9026,
     "MRR@1": 0.8,
-    "MRR@5": 0.8667,
-    "MAP": 0.8256,
-    "Emotion_Cosine_Mean": 0.1679
+    "MRR@5": 0.9,
+    "MAP": 0.8367,
+    "Emotion_Cosine_Mean": 0.1158
   },
   "queries": [
     {
@@ -23,28 +23,28 @@
       "mrr@1": 1.0,
       "mrr@5": 1.0,
       "ap": 1.0,
-      "emotion_cosine": 0.1666
+      "emotion_cosine": 0.1176
     },
     {
       "id": "Q2",
       "topik": "Persahabatan & Coming-of-Age",
       "query": "Aku lagi galau banget butuh cerita persahabatan hangat dan coming-of-age",
-      "top1_title": "on friendship a book for teenagers",
-      "top1_genre": "Coming-of-Age & Friendship",
+      "top1_title": "yesterday i cried celebrating the lessons of living and loving",
+      "top1_genre": "Young Adult (Remaja)",
       "p@3": 0.3333,
       "p@5": 0.6,
-      "ndcg@3": 0.4693,
-      "ndcg@5": 0.8529,
-      "mrr@1": 1.0,
-      "mrr@5": 1.0,
-      "ap": 0.7,
-      "emotion_cosine": 0.2061
+      "ndcg@3": 0.2961,
+      "ndcg@5": 0.6797,
+      "mrr@1": 0.0,
+      "mrr@5": 0.5,
+      "ap": 0.5333,
+      "emotion_cosine": 0.1302
     },
     {
       "id": "Q3",
       "topik": "Fantasi, Sihir & Petualangan",
       "query": "Cerita fantasi sihir penuh petualangan dan misteri menegangkan",
-      "top1_title": "the haunted wizard wizard in rhyme",
+      "top1_title": "the forgotten beasts of eld",
       "top1_genre": "Fantasy & Sci-Fi",
       "p@3": 1.0,
       "p@5": 0.8,
@@ -53,7 +53,7 @@
       "mrr@1": 1.0,
       "mrr@5": 1.0,
       "ap": 0.95,
-      "emotion_cosine": 0.2276
+      "emotion_cosine": 0.1523
     },
     {
       "id": "Q4",
@@ -62,28 +62,28 @@
       "top1_title": "we",
       "top1_genre": "Sci-Fi",
       "p@3": 0.3333,
-      "p@5": 0.2,
-      "ndcg@3": 1.0,
-      "ndcg@5": 1.0,
+      "p@5": 0.4,
+      "ndcg@3": 0.6131,
+      "ndcg@5": 0.8503,
       "mrr@1": 1.0,
       "mrr@5": 1.0,
-      "ap": 1.0,
-      "emotion_cosine": 0.1039
+      "ap": 0.7,
+      "emotion_cosine": 0.0708
     },
     {
       "id": "Q5",
       "topik": "Misteri & Investigasi Kasus",
       "query": "Buku misteri detektif pemecahan kasus kriminal untuk remaja",
-      "top1_title": "the habits of highly effective teens",
-      "top1_genre": "Coming-of-Age & Friendship",
-      "p@3": 0.3333,
-      "p@5": 0.6,
-      "ndcg@3": 0.2346,
-      "ndcg@5": 0.6183,
-      "mrr@1": 0.0,
-      "mrr@5": 0.3333,
-      "ap": 0.4778,
-      "emotion_cosine": 0.1351
+      "top1_title": "a traitor to memory inspector lynley",
+      "top1_genre": "Mystery & Thriller & Horror",
+      "p@3": 1.0,
+      "p@5": 1.0,
+      "ndcg@3": 1.0,
+      "ndcg@5": 1.0,
+      "mrr@1": 1.0,
+      "mrr@5": 1.0,
+      "ap": 1.0,
+      "emotion_cosine": 0.108
     }
   ]
 }

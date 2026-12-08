@@ -8,24 +8,24 @@
 
 | Metrik Evaluasi | Skor Pengujian Sistem | Standar Paper RecSys '25 | Keterangan & Makna |
 |---|:---:|:---:|---|
-| **P@3 (Precision@3)** | **0.6000** (60.0%) | 0.633 – 0.967 | Presisi 3 rekomendasi teratas |
-| **P@5 (Precision@5)** | **0.6400** (64.0%) | 0.560 – 0.900 | Presisi 5 rekomendasi teratas |
-| **nDCG@3** | **0.7408** | 0.695 – 0.972 | Kualitas ranking di posisi 3 teratas |
-| **nDCG@5** | **0.8908** | 0.707 – 0.976 | Kualitas ranking di posisi 5 teratas |
+| **P@3 (Precision@3)** | **0.7333** (73.3%) | 0.633 – 0.967 | Presisi 3 rekomendasi teratas |
+| **P@5 (Precision@5)** | **0.7600** (76.0%) | 0.560 – 0.900 | Presisi 5 rekomendasi teratas |
+| **nDCG@3** | **0.7818** | 0.695 – 0.972 | Kualitas ranking di posisi 3 teratas |
+| **nDCG@5** | **0.9026** | 0.707 – 0.976 | Kualitas ranking di posisi 5 teratas |
 | **MRR@1** | **0.8000** | 0.683 – 0.940 | Ketepatan posisi ranking #1 |
-| **MRR@5** | **0.8667** | 0.683 – 0.940 | Kecepatan menemukan buku relevan pertama |
-| **MAP** | **0.8256** | 0.611 – 0.943 | Mean Average Precision keseluruhan |
-| **Emotion Cosine** | **0.1679** | > 0.0 | Tingkat keselarasan emosi buku dengan mood pembaca |
+| **MRR@5** | **0.9000** | 0.683 – 0.940 | Kecepatan menemukan buku relevan pertama |
+| **MAP** | **0.8367** | 0.611 – 0.943 | Mean Average Precision keseluruhan |
+| **Emotion Cosine** | **0.1158** | > 0.0 | Tingkat keselarasan emosi buku dengan mood pembaca |
 
 ### 2. Rincian Skor Metrik Lengkap per Kueri Uji
 
 | ID | Topik Minat Baca | P@3 | P@5 | nDCG@3 | nDCG@5 | MRR@1 | MRR@5 | MAP | Emo Cosine | Buku Peringkat #1 Terpilih |
 |:---:|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| **Q1** | Romansa Remaja Sekolah | 1.00 | 1.00 | 1.0000 | 1.0000 | 1.00 | 1.00 | 1.0000 | 0.1666 | **say goodnight gracie** (Friendship & School Life) |
-| **Q2** | Persahabatan & Coming-of-Age | 0.33 | 0.60 | 0.4693 | 0.8529 | 1.00 | 1.00 | 0.7000 | 0.2061 | **on friendship a book for teenagers** (Coming-of-Age & Friendship) |
-| **Q3** | Fantasi, Sihir & Petualangan | 1.00 | 0.80 | 1.0000 | 0.9829 | 1.00 | 1.00 | 0.9500 | 0.2276 | **the haunted wizard wizard in rhyme** (Fantasy & Sci-Fi) |
-| **Q4** | Fiksi Ilmiah & Distopia Remaja | 0.33 | 0.20 | 1.0000 | 1.0000 | 1.00 | 1.00 | 1.0000 | 0.1039 | **we** (Sci-Fi) |
-| **Q5** | Misteri & Investigasi Kasus | 0.33 | 0.60 | 0.2346 | 0.6183 | 0.00 | 0.33 | 0.4778 | 0.1351 | **the habits of highly effective teens** (Coming-of-Age & Friendship) |
+| **Q1** | Romansa Remaja Sekolah | 1.00 | 1.00 | 1.0000 | 1.0000 | 1.00 | 1.00 | 1.0000 | 0.1176 | **say goodnight gracie** (Friendship & School Life) |
+| **Q2** | Persahabatan & Coming-of-Age | 0.33 | 0.60 | 0.2961 | 0.6797 | 0.00 | 0.50 | 0.5333 | 0.1302 | **yesterday i cried celebrating the lessons of living and loving** (Young Adult (Remaja)) |
+| **Q3** | Fantasi, Sihir & Petualangan | 1.00 | 0.80 | 1.0000 | 0.9829 | 1.00 | 1.00 | 0.9500 | 0.1523 | **the forgotten beasts of eld** (Fantasy & Sci-Fi) |
+| **Q4** | Fiksi Ilmiah & Distopia Remaja | 0.33 | 0.40 | 0.6131 | 0.8503 | 1.00 | 1.00 | 0.7000 | 0.0708 | **we** (Sci-Fi) |
+| **Q5** | Misteri & Investigasi Kasus | 1.00 | 1.00 | 1.0000 | 1.0000 | 1.00 | 1.00 | 1.0000 | 0.1080 | **a traitor to memory inspector lynley** (Mystery & Thriller & Horror) |
 
 
 #### Kueri Pengujian yang Digunakan:
